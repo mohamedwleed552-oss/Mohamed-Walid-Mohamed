@@ -1,0 +1,92 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #222;
+  color: #fff;
+  padding: 50px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.highlight {
+  color: #00adb5;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+/* Sections */
+.container {
+  width: 80%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 0;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #00adb5;
+}
+
+/* Skills */
+#skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+#skills li {
+  background: #eee;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* Projects */
+.project {
+  background: #fff;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* Testimonials */
+blockquote {
+  background: #fff;
+  border-left: 5px solid #00adb5;
+  margin: 15px 0;
+  padding: 10px 15px;
+  font-style: italic;
+  border-radius: 5px;
+}
+
+cite {
+  display: block;
+  margin-top: 5px;
+  font-weight: bold;
+  text-align: right;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 20px;
+}
